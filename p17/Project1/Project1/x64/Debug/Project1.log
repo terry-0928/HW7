@@ -1,0 +1,4 @@
+﻿  Source.cpp
+D:\學校檔案\程式與數位\高階程式\hw\高階實習作業程式\115-1HW7\p17\sourse\Source.cpp(13,22): warning C4267: '=': 將 'size_t' 轉換為 'int'，資料可能遺失
+  LINK : 最後的累加連結找不到或未建置 D:\學校檔案\程式與數位\高階程式\hw\高階實習作業程式\115-1HW7\p17\Project1\x64\Debug\Project1.exe，正在執行完整連結
+  Project1.vcxproj -> D:\學校檔案\程式與數位\高階程式\hw\高階實習作業程式\115-1HW7\p17\Project1\x64\Debug\Project1.exe
